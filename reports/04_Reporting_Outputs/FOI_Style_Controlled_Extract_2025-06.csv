@@ -1,0 +1,505 @@
+﻿reporting_period,agency_key,business_unit_key,claim_type_group,claim_status_group,liability_status_group,injury_type_group,psychological_physical_group,claim_count,lost_time_claim_count,total_days_lost,total_payment_amount,total_recovery_amount,total_gst_amount,total_net_payment_amount,total_claim_cost_amount,claim_classification_review_count,suppression_applied_flag,disclosure_caveat
+2025-06,1,1,Lost Time,Open or Pending,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,1,Lost Time,Rejected,Rejected,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,1,Medical Only,Open or Pending,Pending,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,1,Medical Only,Rejected,Rejected,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,1,Other Claim Type,Active,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,1,Other Claim Type,Closed,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,1,Other Claim Type,Open or Pending,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,1,Other Claim Type,Open or Pending,Pending,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,1,Other Claim Type,Rejected,Rejected,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,1,Lost Time,Active,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,1,Lost Time,Closed,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,1,Lost Time,Open or Pending,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,1,Lost Time,Open or Pending,Pending,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,1,Lost Time,Rejected,Rejected,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,1,Medical Only,Active,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,1,Medical Only,Open or Pending,Pending,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,1,Medical Only,Open or Pending,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,1,Other Claim Type,Active,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,1,Other Claim Type,Closed,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,1,Lost Time,Active,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,1,Lost Time,Closed,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,1,Lost Time,Rejected,Rejected,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,1,Medical Only,Active,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,1,Medical Only,Closed,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,1,Medical Only,Open or Pending,Pending,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,1,Medical Only,Rejected,Rejected,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,1,Other Claim Type,Active,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,1,Other Claim Type,Closed,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,2,Common Law,Active,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,2,Lost Time,Open or Pending,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,2,Lost Time,Rejected,Rejected,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,2,Medical Only,Open or Pending,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,2,Medical Only,Rejected,Rejected,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,2,Other Claim Type,Active,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,2,Other Claim Type,Closed,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,2,Other Claim Type,Open or Pending,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,2,Other Claim Type,Open or Pending,Pending,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,2,Lost Time,Closed,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,2,Lost Time,Open or Pending,Pending,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,2,Lost Time,Rejected,Rejected,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,2,Medical Only,Active,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,2,Medical Only,Closed,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,2,Medical Only,Open or Pending,Pending,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,2,Other Claim Type,Active,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,2,Common Law,Active,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,2,Lost Time,Active,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,2,Lost Time,Closed,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,2,Lost Time,Open or Pending,Pending,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,2,Lost Time,Rejected,Rejected,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,2,Medical Only,Active,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,2,Medical Only,Closed,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,2,Medical Only,Open or Pending,Pending,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,2,Medical Only,Rejected,Rejected,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,2,Other Claim Type,Active,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,3,Lost Time,Open or Pending,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,3,Lost Time,Rejected,Rejected,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,3,Medical Only,Open or Pending,Pending,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,3,Medical Only,Rejected,Rejected,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,3,Other Claim Type,Active,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,3,Common Law,Active,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,3,Lost Time,Closed,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,3,Lost Time,Open or Pending,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,3,Lost Time,Open or Pending,Pending,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,3,Lost Time,Rejected,Rejected,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,3,Medical Only,Closed,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,3,Medical Only,Open or Pending,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,3,Medical Only,Rejected,Rejected,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,3,Other Claim Type,Open or Pending,Pending,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,3,Lost Time,Active,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,3,Medical Only,Active,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,3,Medical Only,Closed,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,3,Medical Only,Rejected,Rejected,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,2,4,Common Law,Closed,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,2,4,Lost Time,Closed,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,2,4,Lost Time,Open or Pending,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,2,4,Lost Time,Rejected,Rejected,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,2,4,Medical Only,Open or Pending,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,2,4,Other Claim Type,Active,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,2,4,Other Claim Type,Closed,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,2,4,Other Claim Type,Open or Pending,Pending,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,2,4,Lost Time,Closed,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,2,4,Lost Time,Open or Pending,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,2,4,Lost Time,Open or Pending,Pending,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,2,4,Medical Only,Active,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,2,4,Medical Only,Open or Pending,Pending,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,2,4,Lost Time,Active,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,2,4,Lost Time,Closed,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,2,4,Medical Only,Active,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,2,5,Common Law,Active,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,2,5,Lost Time,Open or Pending,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,2,5,Medical Only,Open or Pending,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,2,5,Medical Only,Open or Pending,Pending,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,2,5,Medical Only,Rejected,Rejected,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,2,5,Other Claim Type,Active,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,2,5,Other Claim Type,Closed,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,2,5,Other Claim Type,Open or Pending,Pending,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,2,5,Lost Time,Active,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,2,5,Lost Time,Closed,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,2,5,Lost Time,Open or Pending,Pending,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,2,5,Lost Time,Rejected,Rejected,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,2,5,Medical Only,Active,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,2,5,Medical Only,Closed,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,2,5,Lost Time,Active,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,2,5,Lost Time,Closed,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,2,5,Lost Time,Open or Pending,Pending,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,2,5,Medical Only,Active,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,2,5,Medical Only,Open or Pending,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,2,5,Other Claim Type,Rejected,Rejected,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,2,6,Lost Time,Rejected,Rejected,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,2,6,Medical Only,Open or Pending,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,2,6,Medical Only,Open or Pending,Pending,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,2,6,Medical Only,Rejected,Rejected,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,2,6,Other Claim Type,Active,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,2,6,Other Claim Type,Closed,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,2,6,Other Claim Type,Open or Pending,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,2,6,Other Claim Type,Open or Pending,Pending,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,2,6,Other Claim Type,Rejected,Rejected,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,2,6,Lost Time,Open or Pending,Pending,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,2,6,Lost Time,Open or Pending,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,2,6,Medical Only,Active,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,2,6,Medical Only,Open or Pending,Pending,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,2,6,Medical Only,Rejected,Rejected,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,2,6,Lost Time,Active,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,2,6,Lost Time,Rejected,Rejected,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,2,6,Medical Only,Open or Pending,Pending,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,2,6,Other Claim Type,Active,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,3,7,Common Law,Active,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,3,7,Common Law,Open or Pending,Pending,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,3,7,Medical Only,Open or Pending,Pending,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,3,7,Medical Only,Rejected,Rejected,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,3,7,Other Claim Type,Active,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,3,7,Other Claim Type,Open or Pending,Pending,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,3,7,Other Claim Type,Rejected,Rejected,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,3,7,Common Law,Active,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,3,7,Common Law,Open or Pending,Pending,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,3,7,Lost Time,Closed,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,3,7,Lost Time,Open or Pending,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,3,7,Lost Time,Rejected,Rejected,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,3,7,Medical Only,Active,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,3,7,Medical Only,Closed,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,3,7,Other Claim Type,Rejected,Rejected,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,3,7,Common Law,Closed,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,3,7,Lost Time,Open or Pending,Pending,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,3,7,Medical Only,Closed,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,3,7,Medical Only,Rejected,Rejected,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,3,8,Lost Time,Open or Pending,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,3,8,Lost Time,Open or Pending,Pending,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,3,8,Lost Time,Rejected,Rejected,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,3,8,Medical Only,Open or Pending,Pending,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,3,8,Medical Only,Rejected,Rejected,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,3,8,Other Claim Type,Active,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,3,8,Other Claim Type,Closed,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,3,8,Other Claim Type,Open or Pending,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,3,8,Other Claim Type,Open or Pending,Pending,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,3,8,Common Law,Closed,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,3,8,Lost Time,Closed,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,3,8,Lost Time,Open or Pending,Pending,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,3,8,Medical Only,Active,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,3,8,Medical Only,Closed,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,3,8,Medical Only,Open or Pending,Pending,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,3,8,Other Claim Type,Active,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,3,8,Other Claim Type,Closed,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,3,8,Lost Time,Open or Pending,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,3,8,Lost Time,Rejected,Rejected,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,3,8,Medical Only,Closed,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,3,8,Medical Only,Open or Pending,Pending,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,3,8,Medical Only,Open or Pending,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,3,8,Other Claim Type,Active,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,3,9,Lost Time,Rejected,Rejected,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,3,9,Medical Only,Rejected,Rejected,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,3,9,Other Claim Type,Active,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,3,9,Other Claim Type,Closed,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,3,9,Other Claim Type,Rejected,Rejected,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,3,9,Lost Time,Closed,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,3,9,Lost Time,Open or Pending,Pending,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,3,9,Medical Only,Active,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,3,9,Medical Only,Closed,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,3,9,Medical Only,Open or Pending,Pending,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,3,9,Medical Only,Rejected,Rejected,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,3,9,Lost Time,Active,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,3,9,Lost Time,Rejected,Rejected,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,3,9,Medical Only,Active,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,3,9,Medical Only,Rejected,Rejected,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,4,10,Common Law,Active,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,4,10,Common Law,Rejected,Rejected,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,4,10,Lost Time,Rejected,Rejected,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,4,10,Medical Only,Open or Pending,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,4,10,Medical Only,Open or Pending,Pending,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,4,10,Medical Only,Rejected,Rejected,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,4,10,Other Claim Type,Active,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,4,10,Lost Time,Active,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,4,10,Lost Time,Open or Pending,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,4,10,Lost Time,Rejected,Rejected,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,4,10,Medical Only,Active,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,4,10,Medical Only,Open or Pending,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,4,10,Medical Only,Open or Pending,Pending,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,4,10,Medical Only,Rejected,Rejected,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,4,10,Other Claim Type,Active,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,4,10,Lost Time,Active,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,4,10,Medical Only,Active,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,4,10,Medical Only,Closed,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,4,10,Other Claim Type,Active,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,4,10,Other Claim Type,Closed,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,4,11,Common Law,Closed,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,4,11,Lost Time,Open or Pending,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,4,11,Lost Time,Rejected,Rejected,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,4,11,Medical Only,Open or Pending,Pending,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,4,11,Medical Only,Rejected,Rejected,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,4,11,Other Claim Type,Active,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,4,11,Other Claim Type,Closed,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,4,11,Other Claim Type,Open or Pending,Pending,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,4,11,Other Claim Type,Rejected,Rejected,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,4,11,Lost Time,Closed,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,4,11,Lost Time,Open or Pending,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,4,11,Lost Time,Open or Pending,Pending,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,4,11,Lost Time,Rejected,Rejected,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,4,11,Medical Only,Active,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,4,11,Medical Only,Closed,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,4,11,Other Claim Type,Closed,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,4,11,Other Claim Type,Open or Pending,Pending,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,4,11,Lost Time,Active,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,4,11,Lost Time,Open or Pending,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,4,11,Lost Time,Open or Pending,Pending,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,4,11,Medical Only,Active,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,4,11,Medical Only,Open or Pending,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,4,11,Medical Only,Rejected,Rejected,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,4,12,Common Law,Active,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,4,12,Lost Time,Open or Pending,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,4,12,Lost Time,Rejected,Rejected,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,4,12,Medical Only,Open or Pending,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,4,12,Other Claim Type,Active,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,4,12,Other Claim Type,Open or Pending,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,4,12,Other Claim Type,Open or Pending,Pending,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,4,12,Other Claim Type,Rejected,Rejected,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,4,12,Lost Time,Closed,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,4,12,Lost Time,Open or Pending,Pending,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,4,12,Lost Time,Rejected,Rejected,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,4,12,Medical Only,Closed,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,4,12,Medical Only,Open or Pending,Pending,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,4,12,Lost Time,Active,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,4,12,Lost Time,Closed,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,4,12,Medical Only,Active,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,4,12,Medical Only,Closed,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,4,12,Medical Only,Open or Pending,Pending,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,5,13,Common Law,Active,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,5,13,Common Law,Closed,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,5,13,Lost Time,Rejected,Rejected,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,5,13,Medical Only,Open or Pending,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,5,13,Medical Only,Open or Pending,Pending,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,5,13,Other Claim Type,Active,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,5,13,Other Claim Type,Closed,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,5,13,Common Law,Open or Pending,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,5,13,Lost Time,Closed,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,5,13,Lost Time,Open or Pending,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,5,13,Lost Time,Open or Pending,Pending,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,5,13,Lost Time,Rejected,Rejected,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,5,13,Medical Only,Active,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,5,13,Medical Only,Closed,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,5,13,Medical Only,Open or Pending,Pending,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,5,13,Medical Only,Open or Pending,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,5,13,Common Law,Open or Pending,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,5,13,Lost Time,Active,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,5,13,Lost Time,Open or Pending,Pending,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,5,13,Lost Time,Open or Pending,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,5,13,Medical Only,Active,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,5,13,Medical Only,Closed,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,5,13,Other Claim Type,Closed,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,5,14,Common Law,Rejected,Rejected,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,5,14,Lost Time,Open or Pending,Pending,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,5,14,Lost Time,Open or Pending,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,5,14,Medical Only,Open or Pending,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,5,14,Medical Only,Open or Pending,Pending,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,5,14,Medical Only,Rejected,Rejected,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,5,14,Other Claim Type,Active,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,5,14,Other Claim Type,Closed,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,5,14,Other Claim Type,Open or Pending,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,5,14,Other Claim Type,Open or Pending,Pending,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,5,14,Common Law,Closed,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,5,14,Lost Time,Open or Pending,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,5,14,Lost Time,Open or Pending,Pending,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,5,14,Other Claim Type,Active,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,5,14,Other Claim Type,Closed,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,5,14,Other Claim Type,Open or Pending,Pending,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,5,14,Lost Time,Active,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,5,14,Lost Time,Closed,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,5,14,Lost Time,Open or Pending,Pending,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,5,14,Lost Time,Rejected,Rejected,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,5,14,Medical Only,Active,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,5,14,Medical Only,Closed,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,5,14,Medical Only,Open or Pending,Pending,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,5,15,Common Law,Active,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,5,15,Common Law,Closed,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,5,15,Lost Time,Open or Pending,Pending,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,5,15,Lost Time,Rejected,Rejected,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,5,15,Medical Only,Open or Pending,Pending,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,5,15,Medical Only,Open or Pending,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,5,15,Other Claim Type,Active,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,5,15,Other Claim Type,Open or Pending,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,5,15,Common Law,Active,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,5,15,Lost Time,Open or Pending,Pending,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,5,15,Lost Time,Rejected,Rejected,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,5,15,Medical Only,Active,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,5,15,Medical Only,Closed,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,5,15,Medical Only,Open or Pending,Pending,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,5,15,Medical Only,Open or Pending,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,5,15,Medical Only,Rejected,Rejected,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,5,15,Other Claim Type,Open or Pending,Pending,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,5,15,Lost Time,Active,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,5,15,Lost Time,Closed,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,5,15,Lost Time,Open or Pending,Pending,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,5,15,Medical Only,Active,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,5,15,Medical Only,Closed,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,5,15,Medical Only,Open or Pending,Pending,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,5,15,Medical Only,Open or Pending,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,6,16,Lost Time,Open or Pending,Pending,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,6,16,Medical Only,Open or Pending,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,6,16,Medical Only,Open or Pending,Pending,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,6,16,Medical Only,Rejected,Rejected,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,6,16,Other Claim Type,Closed,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,6,16,Other Claim Type,Open or Pending,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,6,16,Lost Time,Open or Pending,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,6,16,Lost Time,Rejected,Rejected,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,6,16,Medical Only,Active,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,6,16,Medical Only,Closed,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,6,16,Medical Only,Open or Pending,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,6,16,Other Claim Type,Closed,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,6,16,Other Claim Type,Rejected,Rejected,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,6,16,Lost Time,Active,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,6,16,Medical Only,Active,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,6,16,Medical Only,Closed,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,6,16,Medical Only,Open or Pending,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,6,16,Medical Only,Open or Pending,Pending,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,6,17,Common Law,Active,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,6,17,Common Law,Open or Pending,Pending,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,6,17,Lost Time,Open or Pending,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,6,17,Medical Only,Open or Pending,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,6,17,Medical Only,Rejected,Rejected,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,6,17,Other Claim Type,Closed,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,6,17,Lost Time,Closed,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,6,17,Lost Time,Open or Pending,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,6,17,Medical Only,Active,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,6,17,Medical Only,Closed,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,6,17,Lost Time,Active,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,6,17,Lost Time,Closed,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,6,17,Lost Time,Open or Pending,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,6,17,Medical Only,Active,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,6,17,Medical Only,Rejected,Rejected,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,6,18,Common Law,Active,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,6,18,Lost Time,Open or Pending,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,6,18,Lost Time,Open or Pending,Pending,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,6,18,Lost Time,Rejected,Rejected,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,6,18,Other Claim Type,Closed,Accepted,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,6,18,Other Claim Type,Open or Pending,Pending,Physical Injury,Physical Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,6,18,Lost Time,Open or Pending,Pending,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,6,18,Medical Only,Active,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,6,18,Medical Only,Closed,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,6,18,Medical Only,Rejected,Rejected,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,6,18,Other Claim Type,Open or Pending,Accepted,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,6,18,Other Claim Type,Rejected,Rejected,Psychological Injury,Psychological Injury,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,6,18,Lost Time,Active,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,6,18,Lost Time,Closed,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,6,18,Medical Only,Active,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,6,18,Medical Only,Closed,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,6,18,Medical Only,Rejected,Rejected,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,6,18,Other Claim Type,Active,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,6,18,Other Claim Type,Closed,Accepted,Review or Other,Review or Other,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,1,Small-count suppression applied because grouped claim count is between 1 and 4.
+2025-06,1,1,Lost Time,Active,Accepted,Physical Injury,Physical Injury,9,9,195,161417.62,936.25,7200.93,160481.37,160481.37,0,0,No small-count suppression applied.
+2025-06,1,1,Lost Time,Closed,Accepted,Physical Injury,Physical Injury,15,15,400,222201.48,2694.02,9559.86,219507.46,219507.46,0,0,No small-count suppression applied.
+2025-06,1,1,Lost Time,Open or Pending,Pending,Physical Injury,Physical Injury,5,5,90,0.00,0.00,0.00,0.00,0.00,0,0,No small-count suppression applied.
+2025-06,1,1,Medical Only,Active,Accepted,Physical Injury,Physical Injury,10,3,125,80544.97,0.00,4662.00,80544.97,80544.97,0,0,No small-count suppression applied.
+2025-06,1,1,Medical Only,Closed,Accepted,Physical Injury,Physical Injury,14,4,180,102187.50,724.12,6265.98,101463.38,101463.38,0,0,No small-count suppression applied.
+2025-06,1,1,Medical Only,Open or Pending,Accepted,Physical Injury,Physical Injury,5,1,20,24623.66,0.00,909.25,24623.66,24623.66,0,0,No small-count suppression applied.
+2025-06,1,2,Lost Time,Active,Accepted,Physical Injury,Physical Injury,11,11,345,197040.30,1182.52,8095.60,195857.78,195857.78,0,0,No small-count suppression applied.
+2025-06,1,2,Lost Time,Closed,Accepted,Physical Injury,Physical Injury,17,17,555,309496.19,2786.14,15171.67,306710.05,306710.05,0,0,No small-count suppression applied.
+2025-06,1,2,Lost Time,Open or Pending,Pending,Physical Injury,Physical Injury,6,6,185,0.00,0.00,0.00,0.00,0.00,0,0,No small-count suppression applied.
+2025-06,1,2,Medical Only,Active,Accepted,Physical Injury,Physical Injury,12,4,135,106485.97,483.70,6467.02,106002.27,106002.27,0,0,No small-count suppression applied.
+2025-06,1,2,Medical Only,Closed,Accepted,Physical Injury,Physical Injury,14,2,30,64453.29,0.00,4133.63,64453.29,64453.29,0,0,No small-count suppression applied.
+2025-06,1,2,Medical Only,Open or Pending,Pending,Physical Injury,Physical Injury,6,2,105,0.00,0.00,0.00,0.00,0.00,0,0,No small-count suppression applied.
+2025-06,1,2,Lost Time,Active,Accepted,Psychological Injury,Psychological Injury,11,11,300,296388.22,1733.87,13350.59,294654.35,294654.35,0,0,No small-count suppression applied.
+2025-06,1,3,Lost Time,Active,Accepted,Physical Injury,Physical Injury,9,9,185,137466.59,1178.20,5984.35,136288.39,136288.39,0,0,No small-count suppression applied.
+2025-06,1,3,Lost Time,Closed,Accepted,Physical Injury,Physical Injury,8,8,290,168871.82,1208.83,6858.51,167662.99,167662.99,0,0,No small-count suppression applied.
+2025-06,1,3,Lost Time,Open or Pending,Pending,Physical Injury,Physical Injury,5,5,225,0.00,0.00,0.00,0.00,0.00,0,0,No small-count suppression applied.
+2025-06,1,3,Medical Only,Active,Accepted,Physical Injury,Physical Injury,13,1,15,74742.25,0.00,5941.22,74742.25,74742.25,0,0,No small-count suppression applied.
+2025-06,1,3,Medical Only,Closed,Accepted,Physical Injury,Physical Injury,8,1,30,24204.25,747.05,1858.28,23457.20,23457.20,0,0,No small-count suppression applied.
+2025-06,1,3,Medical Only,Open or Pending,Accepted,Physical Injury,Physical Injury,5,1,10,18542.63,65.65,1536.26,18476.98,18476.98,0,0,No small-count suppression applied.
+2025-06,1,3,Lost Time,Active,Accepted,Psychological Injury,Psychological Injury,8,8,230,229749.60,442.58,8314.96,229307.02,229307.02,0,0,No small-count suppression applied.
+2025-06,1,3,Medical Only,Active,Accepted,Psychological Injury,Psychological Injury,6,2,35,115365.35,582.82,7850.28,114782.53,114782.53,0,0,No small-count suppression applied.
+2025-06,2,4,Lost Time,Active,Accepted,Physical Injury,Physical Injury,11,11,280,167885.65,1123.30,9017.76,166762.35,166762.35,0,0,No small-count suppression applied.
+2025-06,2,4,Lost Time,Open or Pending,Pending,Physical Injury,Physical Injury,9,9,210,0.00,0.00,0.00,0.00,0.00,0,0,No small-count suppression applied.
+2025-06,2,4,Medical Only,Active,Accepted,Physical Injury,Physical Injury,12,3,35,76163.33,120.31,5513.70,76043.02,76043.02,0,0,No small-count suppression applied.
+2025-06,2,4,Medical Only,Closed,Accepted,Physical Injury,Physical Injury,6,1,45,51344.47,242.61,2782.45,51101.86,51101.86,0,0,No small-count suppression applied.
+2025-06,2,4,Medical Only,Open or Pending,Pending,Physical Injury,Physical Injury,5,0,0,0.00,0.00,0.00,0.00,0.00,0,0,No small-count suppression applied.
+2025-06,2,4,Lost Time,Active,Accepted,Psychological Injury,Psychological Injury,6,6,105,133748.28,359.02,6451.43,133389.26,133389.26,0,0,No small-count suppression applied.
+2025-06,2,5,Lost Time,Active,Accepted,Physical Injury,Physical Injury,12,12,325,203733.24,849.00,8828.41,202884.24,202884.24,0,0,No small-count suppression applied.
+2025-06,2,5,Lost Time,Closed,Accepted,Physical Injury,Physical Injury,8,8,200,93602.07,248.78,4794.19,93353.29,93353.29,0,0,No small-count suppression applied.
+2025-06,2,5,Lost Time,Open or Pending,Pending,Physical Injury,Physical Injury,7,7,205,0.00,0.00,0.00,0.00,0.00,0,0,No small-count suppression applied.
+2025-06,2,5,Lost Time,Rejected,Rejected,Physical Injury,Physical Injury,5,5,170,0.00,0.00,0.00,0.00,0.00,0,0,No small-count suppression applied.
+2025-06,2,5,Medical Only,Active,Accepted,Physical Injury,Physical Injury,15,1,45,62007.71,463.12,6200.81,61544.59,61544.59,0,0,No small-count suppression applied.
+2025-06,2,5,Medical Only,Closed,Accepted,Physical Injury,Physical Injury,13,1,20,62083.39,83.60,5501.47,61999.79,61999.79,0,0,No small-count suppression applied.
+2025-06,2,6,Lost Time,Active,Accepted,Physical Injury,Physical Injury,18,18,640,314205.79,160.58,14672.59,314045.21,314045.21,0,0,No small-count suppression applied.
+2025-06,2,6,Lost Time,Closed,Accepted,Physical Injury,Physical Injury,15,15,410,252431.56,1306.97,10934.54,251124.59,251124.59,0,0,No small-count suppression applied.
+2025-06,2,6,Lost Time,Open or Pending,Pending,Physical Injury,Physical Injury,8,8,210,0.00,0.00,0.00,0.00,0.00,0,0,No small-count suppression applied.
+2025-06,2,6,Lost Time,Open or Pending,Accepted,Physical Injury,Physical Injury,6,6,185,92155.12,1090.27,4696.79,91064.85,91064.85,0,0,No small-count suppression applied.
+2025-06,2,6,Medical Only,Active,Accepted,Physical Injury,Physical Injury,14,3,65,102040.58,1420.76,8015.18,100619.82,100619.82,0,0,No small-count suppression applied.
+2025-06,2,6,Medical Only,Closed,Accepted,Physical Injury,Physical Injury,12,4,60,90374.02,693.85,5470.47,89680.17,89680.17,0,0,No small-count suppression applied.
+2025-06,2,6,Lost Time,Active,Accepted,Psychological Injury,Psychological Injury,5,5,240,149604.30,299.37,5727.31,149304.93,149304.93,0,0,No small-count suppression applied.
+2025-06,2,6,Lost Time,Closed,Accepted,Psychological Injury,Psychological Injury,6,6,160,141786.30,1050.38,5561.54,140735.92,140735.92,0,0,No small-count suppression applied.
+2025-06,2,6,Medical Only,Active,Accepted,Review or Other,Review or Other,6,1,60,39944.85,0.00,2730.40,39944.85,39944.85,6,0,No small-count suppression applied.
+2025-06,3,7,Lost Time,Active,Accepted,Physical Injury,Physical Injury,21,21,540,339183.79,1815.83,15068.60,337367.96,337367.96,0,0,No small-count suppression applied.
+2025-06,3,7,Lost Time,Closed,Accepted,Physical Injury,Physical Injury,9,9,190,138652.08,450.74,4167.55,138201.34,138201.34,0,0,No small-count suppression applied.
+2025-06,3,7,Lost Time,Open or Pending,Pending,Physical Injury,Physical Injury,5,5,120,0.00,0.00,0.00,0.00,0.00,0,0,No small-count suppression applied.
+2025-06,3,7,Lost Time,Open or Pending,Accepted,Physical Injury,Physical Injury,5,5,95,55443.46,64.00,2349.02,55379.46,55379.46,0,0,No small-count suppression applied.
+2025-06,3,7,Lost Time,Rejected,Rejected,Physical Injury,Physical Injury,6,6,155,0.00,0.00,0.00,0.00,0.00,0,0,No small-count suppression applied.
+2025-06,3,7,Medical Only,Active,Accepted,Physical Injury,Physical Injury,16,5,180,137869.21,1193.94,7798.80,136675.27,136675.27,0,0,No small-count suppression applied.
+2025-06,3,7,Medical Only,Closed,Accepted,Physical Injury,Physical Injury,10,1,45,43519.17,138.27,2645.64,43380.90,43380.90,0,0,No small-count suppression applied.
+2025-06,3,7,Medical Only,Open or Pending,Accepted,Physical Injury,Physical Injury,5,2,65,39450.63,0.00,2215.35,39450.63,39450.63,0,0,No small-count suppression applied.
+2025-06,3,7,Lost Time,Active,Accepted,Psychological Injury,Psychological Injury,5,5,140,129625.87,260.20,4372.49,129365.67,129365.67,0,0,No small-count suppression applied.
+2025-06,3,8,Lost Time,Active,Accepted,Physical Injury,Physical Injury,15,15,390,290025.63,3677.96,13876.05,286347.67,286347.67,0,0,No small-count suppression applied.
+2025-06,3,8,Lost Time,Closed,Accepted,Physical Injury,Physical Injury,15,15,435,242724.79,2113.86,10273.38,240610.93,240610.93,0,0,No small-count suppression applied.
+2025-06,3,8,Medical Only,Active,Accepted,Physical Injury,Physical Injury,11,5,110,136024.99,756.52,7879.93,135268.47,135268.47,0,0,No small-count suppression applied.
+2025-06,3,8,Medical Only,Closed,Accepted,Physical Injury,Physical Injury,9,1,60,40128.98,166.76,2972.32,39962.22,39962.22,0,0,No small-count suppression applied.
+2025-06,3,8,Medical Only,Open or Pending,Accepted,Physical Injury,Physical Injury,5,2,75,43199.42,0.00,2118.66,43199.42,43199.42,0,0,No small-count suppression applied.
+2025-06,3,8,Lost Time,Active,Accepted,Psychological Injury,Psychological Injury,7,7,175,188822.75,537.87,7553.58,188284.88,188284.88,0,0,No small-count suppression applied.
+2025-06,3,9,Lost Time,Active,Accepted,Physical Injury,Physical Injury,16,16,425,309763.45,1374.64,14250.59,308388.81,308388.81,0,0,No small-count suppression applied.
+2025-06,3,9,Lost Time,Closed,Accepted,Physical Injury,Physical Injury,8,8,320,138777.17,502.24,5661.05,138274.93,138274.93,0,0,No small-count suppression applied.
+2025-06,3,9,Lost Time,Open or Pending,Accepted,Physical Injury,Physical Injury,5,5,95,44519.66,138.41,1731.23,44381.25,44381.25,0,0,No small-count suppression applied.
+2025-06,3,9,Lost Time,Open or Pending,Pending,Physical Injury,Physical Injury,6,6,165,0.00,0.00,0.00,0.00,0.00,0,0,No small-count suppression applied.
+2025-06,3,9,Medical Only,Active,Accepted,Physical Injury,Physical Injury,17,5,80,113700.16,517.12,8319.06,113183.04,113183.04,0,0,No small-count suppression applied.
+2025-06,3,9,Medical Only,Closed,Accepted,Physical Injury,Physical Injury,10,2,20,58884.04,320.37,4150.14,58563.67,58563.67,0,0,No small-count suppression applied.
+2025-06,3,9,Medical Only,Open or Pending,Accepted,Physical Injury,Physical Injury,5,1,15,24293.10,61.85,2066.22,24231.25,24231.25,0,0,No small-count suppression applied.
+2025-06,3,9,Medical Only,Open or Pending,Pending,Physical Injury,Physical Injury,7,1,10,0.00,0.00,0.00,0.00,0.00,0,0,No small-count suppression applied.
+2025-06,3,9,Lost Time,Active,Accepted,Psychological Injury,Psychological Injury,5,5,190,183681.87,2427.96,6550.62,181253.91,181253.91,0,0,No small-count suppression applied.
+2025-06,3,9,Lost Time,Rejected,Rejected,Psychological Injury,Psychological Injury,5,5,160,0.00,0.00,0.00,0.00,0.00,0,0,No small-count suppression applied.
+2025-06,4,10,Lost Time,Active,Accepted,Physical Injury,Physical Injury,12,12,350,233951.79,6300.59,9457.00,227651.20,227651.20,0,0,No small-count suppression applied.
+2025-06,4,10,Lost Time,Closed,Accepted,Physical Injury,Physical Injury,7,7,190,120321.67,727.37,3683.63,119594.30,119594.30,0,0,No small-count suppression applied.
+2025-06,4,10,Lost Time,Open or Pending,Accepted,Physical Injury,Physical Injury,6,6,175,35582.75,0.00,1856.77,35582.75,35582.75,0,0,No small-count suppression applied.
+2025-06,4,10,Lost Time,Open or Pending,Pending,Physical Injury,Physical Injury,5,5,135,0.00,0.00,0.00,0.00,0.00,0,0,No small-count suppression applied.
+2025-06,4,10,Medical Only,Active,Accepted,Physical Injury,Physical Injury,11,1,5,64451.09,320.62,4777.28,64130.47,64130.47,0,0,No small-count suppression applied.
+2025-06,4,10,Medical Only,Closed,Accepted,Physical Injury,Physical Injury,8,2,90,63199.77,466.99,4296.22,62732.78,62732.78,0,0,No small-count suppression applied.
+2025-06,4,10,Lost Time,Closed,Accepted,Psychological Injury,Psychological Injury,5,5,85,124240.31,0.00,5137.43,124240.31,124240.31,0,0,No small-count suppression applied.
+2025-06,4,11,Lost Time,Active,Accepted,Physical Injury,Physical Injury,13,13,400,244481.16,1437.29,11178.15,243043.87,243043.87,0,0,No small-count suppression applied.
+2025-06,4,11,Lost Time,Closed,Accepted,Physical Injury,Physical Injury,6,6,140,93098.80,889.36,5212.06,92209.44,92209.44,0,0,No small-count suppression applied.
+2025-06,4,11,Lost Time,Open or Pending,Pending,Physical Injury,Physical Injury,5,5,105,0.00,0.00,0.00,0.00,0.00,0,0,No small-count suppression applied.
+2025-06,4,11,Medical Only,Active,Accepted,Physical Injury,Physical Injury,13,1,5,73284.09,869.81,6189.75,72414.28,72414.28,0,0,No small-count suppression applied.
+2025-06,4,11,Medical Only,Closed,Accepted,Physical Injury,Physical Injury,11,2,50,48011.53,1029.86,4036.92,46981.67,46981.67,0,0,No small-count suppression applied.
+2025-06,4,11,Medical Only,Open or Pending,Accepted,Physical Injury,Physical Injury,5,0,0,8782.85,103.26,878.30,8679.59,8679.59,0,0,No small-count suppression applied.
+2025-06,4,11,Lost Time,Active,Accepted,Psychological Injury,Psychological Injury,5,5,155,153326.76,432.52,7816.27,152894.24,152894.24,0,0,No small-count suppression applied.
+2025-06,4,12,Lost Time,Active,Accepted,Physical Injury,Physical Injury,17,17,400,310975.85,598.16,12103.18,310377.69,310377.69,0,0,No small-count suppression applied.
+2025-06,4,12,Lost Time,Closed,Accepted,Physical Injury,Physical Injury,10,10,295,149120.18,2918.69,5847.40,146201.49,146201.49,0,0,No small-count suppression applied.
+2025-06,4,12,Lost Time,Open or Pending,Pending,Physical Injury,Physical Injury,10,10,230,0.00,0.00,0.00,0.00,0.00,0,0,No small-count suppression applied.
+2025-06,4,12,Medical Only,Active,Accepted,Physical Injury,Physical Injury,10,0,0,41844.94,962.59,4184.53,40882.35,40882.35,0,0,No small-count suppression applied.
+2025-06,4,12,Medical Only,Closed,Accepted,Physical Injury,Physical Injury,7,1,5,35970.98,0.00,3029.00,35970.98,35970.98,0,0,No small-count suppression applied.
+2025-06,4,12,Medical Only,Open or Pending,Pending,Physical Injury,Physical Injury,8,2,120,0.00,0.00,0.00,0.00,0.00,0,0,No small-count suppression applied.
+2025-06,4,12,Lost Time,Active,Accepted,Psychological Injury,Psychological Injury,5,5,140,145727.27,1030.35,5057.78,144696.92,144696.92,0,0,No small-count suppression applied.
+2025-06,4,12,Medical Only,Active,Accepted,Psychological Injury,Psychological Injury,8,4,135,152033.96,811.07,8169.48,151222.89,151222.89,0,0,No small-count suppression applied.
+2025-06,5,13,Lost Time,Active,Accepted,Physical Injury,Physical Injury,13,13,390,255405.55,1043.08,11036.14,254362.47,254362.47,0,0,No small-count suppression applied.
+2025-06,5,13,Lost Time,Closed,Accepted,Physical Injury,Physical Injury,11,11,280,167033.60,2216.33,7110.49,164817.27,164817.27,0,0,No small-count suppression applied.
+2025-06,5,13,Lost Time,Open or Pending,Pending,Physical Injury,Physical Injury,6,6,120,0.00,0.00,0.00,0.00,0.00,0,0,No small-count suppression applied.
+2025-06,5,13,Lost Time,Open or Pending,Accepted,Physical Injury,Physical Injury,10,10,390,125194.66,838.45,5155.66,124356.21,124356.21,0,0,No small-count suppression applied.
+2025-06,5,13,Medical Only,Active,Accepted,Physical Injury,Physical Injury,17,2,40,85863.69,214.96,7599.68,85648.73,85648.73,0,0,No small-count suppression applied.
+2025-06,5,13,Medical Only,Closed,Accepted,Physical Injury,Physical Injury,8,0,0,20877.58,683.58,2087.75,20194.00,20194.00,0,0,No small-count suppression applied.
+2025-06,5,13,Medical Only,Rejected,Rejected,Physical Injury,Physical Injury,8,3,125,0.00,0.00,0.00,0.00,0.00,0,0,No small-count suppression applied.
+2025-06,5,13,Lost Time,Active,Accepted,Psychological Injury,Psychological Injury,6,6,180,149525.78,437.73,4305.93,149088.05,149088.05,0,0,No small-count suppression applied.
+2025-06,5,14,Lost Time,Active,Accepted,Physical Injury,Physical Injury,20,20,365,300924.02,1757.27,11586.79,299166.75,299166.75,0,0,No small-count suppression applied.
+2025-06,5,14,Lost Time,Closed,Accepted,Physical Injury,Physical Injury,11,11,335,181264.72,2212.20,7734.59,179052.52,179052.52,0,0,No small-count suppression applied.
+2025-06,5,14,Lost Time,Rejected,Rejected,Physical Injury,Physical Injury,7,7,185,0.00,0.00,0.00,0.00,0.00,0,0,No small-count suppression applied.
+2025-06,5,14,Medical Only,Active,Accepted,Physical Injury,Physical Injury,14,4,150,109694.97,2036.33,7966.43,107658.64,107658.64,0,0,No small-count suppression applied.
+2025-06,5,14,Medical Only,Closed,Accepted,Physical Injury,Physical Injury,6,1,5,24070.18,340.76,1664.25,23729.42,23729.42,0,0,No small-count suppression applied.
+2025-06,5,14,Lost Time,Active,Accepted,Psychological Injury,Psychological Injury,9,9,195,240975.98,225.85,10485.58,240750.13,240750.13,0,0,No small-count suppression applied.
+2025-06,5,14,Lost Time,Closed,Accepted,Psychological Injury,Psychological Injury,6,6,205,178102.33,879.19,9311.00,177223.14,177223.14,0,0,No small-count suppression applied.
+2025-06,5,14,Medical Only,Closed,Accepted,Psychological Injury,Psychological Injury,5,1,45,66329.23,0.00,5143.01,66329.23,66329.23,0,0,No small-count suppression applied.
+2025-06,5,15,Lost Time,Active,Accepted,Physical Injury,Physical Injury,15,15,600,300145.72,714.98,12920.02,299430.74,299430.74,0,0,No small-count suppression applied.
+2025-06,5,15,Lost Time,Closed,Accepted,Physical Injury,Physical Injury,13,13,345,217186.59,748.15,7644.34,216438.44,216438.44,0,0,No small-count suppression applied.
+2025-06,5,15,Lost Time,Open or Pending,Accepted,Physical Injury,Physical Injury,6,6,190,53190.25,312.49,3147.73,52877.76,52877.76,0,0,No small-count suppression applied.
+2025-06,5,15,Medical Only,Active,Accepted,Physical Injury,Physical Injury,12,3,125,99426.08,1320.35,5704.73,98105.73,98105.73,0,0,No small-count suppression applied.
+2025-06,5,15,Medical Only,Closed,Accepted,Physical Injury,Physical Injury,9,0,0,36678.74,50.79,3667.88,36627.95,36627.95,0,0,No small-count suppression applied.
+2025-06,5,15,Medical Only,Rejected,Rejected,Physical Injury,Physical Injury,5,1,15,0.00,0.00,0.00,0.00,0.00,0,0,No small-count suppression applied.
+2025-06,5,15,Lost Time,Active,Accepted,Psychological Injury,Psychological Injury,13,13,510,378052.18,1925.53,16388.76,376126.65,376126.65,0,0,No small-count suppression applied.
+2025-06,5,15,Lost Time,Closed,Accepted,Psychological Injury,Psychological Injury,9,9,275,220233.71,3000.02,10141.65,217233.69,217233.69,0,0,No small-count suppression applied.
+2025-06,6,16,Lost Time,Active,Accepted,Physical Injury,Physical Injury,13,13,405,162017.93,671.38,8878.93,161346.55,161346.55,0,0,No small-count suppression applied.
+2025-06,6,16,Lost Time,Closed,Accepted,Physical Injury,Physical Injury,11,11,285,165080.69,2113.64,7263.72,162967.05,162967.05,0,0,No small-count suppression applied.
+2025-06,6,16,Lost Time,Open or Pending,Accepted,Physical Injury,Physical Injury,6,6,185,92470.82,72.17,3618.35,92398.65,92398.65,0,0,No small-count suppression applied.
+2025-06,6,16,Medical Only,Active,Accepted,Physical Injury,Physical Injury,15,2,15,89944.77,387.93,6151.87,89556.84,89556.84,0,0,No small-count suppression applied.
+2025-06,6,16,Medical Only,Closed,Accepted,Physical Injury,Physical Injury,5,0,0,13694.86,0.00,1369.51,13694.86,13694.86,0,0,No small-count suppression applied.
+2025-06,6,16,Lost Time,Active,Accepted,Psychological Injury,Psychological Injury,7,7,205,232587.32,5611.23,9132.66,226976.09,226976.09,0,0,No small-count suppression applied.
+2025-06,6,16,Lost Time,Closed,Accepted,Psychological Injury,Psychological Injury,11,11,350,342858.52,1103.09,12294.07,341755.43,341755.43,0,0,No small-count suppression applied.
+2025-06,6,16,Lost Time,Open or Pending,Pending,Psychological Injury,Psychological Injury,7,7,255,0.00,0.00,0.00,0.00,0.00,0,0,No small-count suppression applied.
+2025-06,6,17,Lost Time,Active,Accepted,Physical Injury,Physical Injury,18,18,550,315921.02,1960.16,13985.70,313960.86,313960.86,0,0,No small-count suppression applied.
+2025-06,6,17,Lost Time,Closed,Accepted,Physical Injury,Physical Injury,16,16,375,239480.80,3805.17,10587.63,235675.63,235675.63,0,0,No small-count suppression applied.
+2025-06,6,17,Lost Time,Open or Pending,Pending,Physical Injury,Physical Injury,5,5,135,0.00,0.00,0.00,0.00,0.00,0,0,No small-count suppression applied.
+2025-06,6,17,Lost Time,Rejected,Rejected,Physical Injury,Physical Injury,6,6,200,0.00,0.00,0.00,0.00,0.00,0,0,No small-count suppression applied.
+2025-06,6,17,Medical Only,Active,Accepted,Physical Injury,Physical Injury,19,3,75,116406.94,271.70,8767.75,116135.24,116135.24,0,0,No small-count suppression applied.
+2025-06,6,17,Medical Only,Closed,Accepted,Physical Injury,Physical Injury,11,0,0,23021.53,0.00,2302.18,23021.53,23021.53,0,0,No small-count suppression applied.
+2025-06,6,17,Medical Only,Open or Pending,Pending,Physical Injury,Physical Injury,6,0,0,0.00,0.00,0.00,0.00,0.00,0,0,No small-count suppression applied.
+2025-06,6,17,Lost Time,Active,Accepted,Psychological Injury,Psychological Injury,7,7,290,243409.41,235.93,10937.91,243173.48,243173.48,0,0,No small-count suppression applied.
+2025-06,6,18,Lost Time,Active,Accepted,Physical Injury,Physical Injury,17,17,465,318245.34,2392.02,11889.62,315853.32,315853.32,0,0,No small-count suppression applied.
+2025-06,6,18,Lost Time,Closed,Accepted,Physical Injury,Physical Injury,5,5,165,95784.74,0.00,3262.98,95784.74,95784.74,0,0,No small-count suppression applied.
+2025-06,6,18,Medical Only,Active,Accepted,Physical Injury,Physical Injury,15,3,110,69692.59,519.17,5450.24,69173.42,69173.42,0,0,No small-count suppression applied.
+2025-06,6,18,Medical Only,Closed,Accepted,Physical Injury,Physical Injury,15,5,170,148553.52,2064.81,9446.20,146488.71,146488.71,0,0,No small-count suppression applied.
+2025-06,6,18,Medical Only,Open or Pending,Accepted,Physical Injury,Physical Injury,6,3,120,56112.55,1240.48,3020.17,54872.07,54872.07,0,0,No small-count suppression applied.
+2025-06,6,18,Medical Only,Open or Pending,Pending,Physical Injury,Physical Injury,6,2,105,0.00,0.00,0.00,0.00,0.00,0,0,No small-count suppression applied.
+2025-06,6,18,Medical Only,Rejected,Rejected,Physical Injury,Physical Injury,5,0,0,0.00,0.00,0.00,0.00,0.00,0,0,No small-count suppression applied.
+2025-06,6,18,Lost Time,Active,Accepted,Psychological Injury,Psychological Injury,6,6,175,133810.95,444.41,6327.16,133366.54,133366.54,0,0,No small-count suppression applied.
+2025-06,6,18,Lost Time,Closed,Accepted,Psychological Injury,Psychological Injury,6,6,190,202647.11,2890.44,9338.01,199756.67,199756.67,0,0,No small-count suppression applied.

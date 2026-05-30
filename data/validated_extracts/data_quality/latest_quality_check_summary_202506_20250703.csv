@@ -1,0 +1,7 @@
+﻿check_run_id,check_run_name,check_run_started_at,check_run_status,check_category,check_status,check_count,total_failed_or_review_record_count
+4,2025-06 source completeness checks,2026-05-20 09:49:49,Completed,Source completeness,Pass,30,0
+5,2025-06 key and relationship checks,2026-05-20 09:56:12,Completed,Key and relationship,Pass,11,0
+5,2025-06 key and relationship checks,2026-05-20 09:56:12,Completed,Key and relationship,Review,3,29
+6,2025-06 claim lifecycle and operational validity checks,2026-05-20 09:59:27,Completed,Claim lifecycle and operational validity,Pass,9,0
+6,2025-06 claim lifecycle and operational validity checks,2026-05-20 09:59:27,Completed,Claim lifecycle and operational validity,Review,7,33
+7,2025-06 privacy and sensitivity classification checks,2026-05-20 10:06:25,Completed,Privacy and sensitivity controls,Review,7,81583

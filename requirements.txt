@@ -1,0 +1,9 @@
+# Core data generation and Excel export
+pandas>=2.2
+openpyxl>=3.1
+numpy>=1.26
+
+# Optional Day 11-12 ML extension
+scikit-learn>=1.4
+pyodbc>=5.1
+xgboost>=2.0

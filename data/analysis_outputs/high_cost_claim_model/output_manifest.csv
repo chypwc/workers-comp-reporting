@@ -1,0 +1,6 @@
+output_name,file_path
+model_comparison,C:\Users\chien\Documents\Repos\CMTED_data_analytics_officer\data\analysis_outputs\high_cost_claim_model\model_comparison.csv
+metric_leader_metrics,C:\Users\chien\Documents\Repos\CMTED_data_analytics_officer\data\analysis_outputs\high_cost_claim_model\metric_leader_metrics.csv
+interpretable_feature_importance,C:\Users\chien\Documents\Repos\CMTED_data_analytics_officer\data\analysis_outputs\high_cost_claim_model\interpretable_feature_importance.csv
+scored_claims,C:\Users\chien\Documents\Repos\CMTED_data_analytics_officer\data\analysis_outputs\high_cost_claim_model\scored_claims.csv
+train_test_profile,C:\Users\chien\Documents\Repos\CMTED_data_analytics_officer\data\analysis_outputs\high_cost_claim_model\train_test_profile.csv

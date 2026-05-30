@@ -1,0 +1,24 @@
+﻿source_investment_id,financial_year,period,transaction_date,posting_date,investment_account_code,investment_account_name_raw,income_category_raw,income_amount,fund_code,source_system,extract_date,reporting_period,source_file_name
+INV000001,2024-25,2025-06,2025-06-05,2025-06-08,430200,Investment Interest Income,Investment Interest,1288.64,UEF,Finance System,2025-07-03,2025-06,investment_income_202506_20250703.xlsx
+INV000002,2024-25,2025-06,2025-06-05,2025-06-05,430200,Investment Interest Income,Investment Interest,3804.21,UEF,Finance System,2025-07-03,2025-06,investment_income_202506_20250703.xlsx
+INV000003,2024-25,2025-06,2025-06-12,2025-06-15,430300,Distribution Income,Distribution Income,2707.03,UEF,Finance System,2025-07-03,2025-06,investment_income_202506_20250703.xlsx
+INV000004,2024-25,2025-06,2025-06-30,2025-06-30,430100,Bank Interest Income,Bank Interest,985.2,UEF,Finance System,2025-07-03,2025-06,investment_income_202506_20250703.xlsx
+INV000005,2024-25,2025-06,2025-06-05,2025-06-06,430200,Investment Interest Income,Investment Interest,1568.52,UEF,Finance System,2025-07-03,2025-06,investment_income_202506_20250703.xlsx
+INV000006,2024-25,2025-06,2025-06-12,2025-06-12,430200,Investment Interest Income,Investment Interest,7182.94,UEF,Finance System,2025-07-03,2025-06,investment_income_202506_20250703.xlsx
+INV000007,2024-25,2025-06,2025-06-19,2025-06-21,430200,Investment Interest Income,Investment Interest,7091.17,UEF,Finance System,2025-07-03,2025-06,investment_income_202506_20250703.xlsx
+INV000008,2024-25,2025-06,2025-06-26,2025-06-26,430100,Bank Interest Income,Bank Interest,1771.08,UEF,Finance System,2025-07-03,2025-06,investment_income_202506_20250703.xlsx
+INV000009,2024-25,2025-06,2025-06-12,2025-06-14,430200,Investment Interest Income,Investment Interest,1490.63,UEF,Finance System,2025-07-03,2025-06,investment_income_202506_20250703.xlsx
+INV000010,2024-25,2025-06,2025-06-26,2025-06-29,430100,Bank Interest Income,Bank Interest,2163.73,UEF,Finance System,2025-07-03,2025-06,investment_income_202506_20250703.xlsx
+INV000011,2024-25,2025-06,2025-06-30,2025-07-02,430200,Investment Interest Income,Investment Interest,3995.49,UEF,Finance System,2025-07-03,2025-06,investment_income_202506_20250703.xlsx
+INV000012,2024-25,2025-06,2025-06-19,2025-06-22,430100,Bank Interest Income,Bank Interest,3537.56,UEF,Finance System,2025-07-03,2025-06,investment_income_202506_20250703.xlsx
+INV000013,2024-25,2025-06,2025-06-19,2025-06-21,430300,Distribution Income,Distribution Income,3227.11,UEF,Finance System,2025-07-03,2025-06,investment_income_202506_20250703.xlsx
+INV000014,2024-25,2025-06,2025-06-26,2025-06-28,430100,Bank Interest Income,Bank Interest,1734.87,UEF,Finance System,2025-07-03,2025-06,investment_income_202506_20250703.xlsx
+INV000015,2024-25,2025-06,2025-06-19,2025-06-20,430100,Bank Interest Income,Bank Interest,3328.42,UEF,Finance System,2025-07-03,2025-06,investment_income_202506_20250703.xlsx
+INV000016,2024-25,2025-06,2025-06-19,2025-06-19,430300,Distribution Income,Distribution Income,2920.36,UEF,Finance System,2025-07-03,2025-06,investment_income_202506_20250703.xlsx
+INV000017,2024-25,2025-06,2025-06-12,2025-06-13,430300,Distribution Income,Distribution Income,4040.52,UEF,Finance System,2025-07-03,2025-06,investment_income_202506_20250703.xlsx
+INV000018,2024-25,2025-06,2025-06-30,2025-06-30,430200,Investment Interest Income,Investment Interest,3559.05,UEF,Finance System,2025-07-03,2025-06,investment_income_202506_20250703.xlsx
+INV000019,2024-25,2025-06,2025-06-19,2025-06-22,430300,Distribution Income,Distribution Income,2382.79,UEF,Finance System,2025-07-03,2025-06,investment_income_202506_20250703.xlsx
+INV000020,2024-25,2025-06,2025-06-05,2025-06-06,430200,Investment Interest Income,Investment Interest,3444.28,UEF,Finance System,2025-07-03,2025-06,investment_income_202506_20250703.xlsx
+INV000021,2024-25,2025-06,2025-06-30,2025-06-30,430100,Bank Interest Income,Bank Interest,5522.75,UEF,Finance System,2025-07-03,2025-06,investment_income_202506_20250703.xlsx
+INV000022,2024-25,2025-06,2025-06-05,2025-06-05,430200,Investment Interest Income,Investment Interest,4962.84,UEF,Finance System,2025-07-03,2025-06,investment_income_202506_20250703.xlsx
+INV000023,2024-25,2025-06,2025-06-05,2025-06-07,430200,Investment Interest Income,Investment Interest,1843.67,UEF,Finance System,2025-07-03,2025-06,investment_income_202506_20250703.xlsx

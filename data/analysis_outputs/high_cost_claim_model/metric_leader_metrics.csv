@@ -1,0 +1,2 @@
+model_name,selection_rate,roc_auc,average_precision,precision,recall,f1,accuracy,true_negative,false_positive,false_negative,true_positive,top_rank_capture_rate,best_cv_score,best_params,is_baseline,candidate_model_rank
+xgboost,0.1,0.8544444444444443,0.4783202943649876,0.45,0.45,0.45,0.89,338,22,22,18,0.45,0.49080640834013955,classifier__learning_rate=0.05; classifier__max_depth=3; classifier__n_estimators=100; classifier__subsample=0.8,False,1

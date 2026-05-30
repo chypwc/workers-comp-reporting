@@ -1,0 +1,4 @@
+﻿insight_area,claim_count,lost_time_claim_count,total_days_lost,total_claim_cost_amount,average_claim_cost_amount,high_cost_threshold_p90,high_cost_claim_count,closing_net_outstanding_liability,movement_net_outstanding_liability
+All claims,2000,1290,37390,25491378.64,12745.689320,27720.116,200,55989822.09,37967221.96
+Psychological injury,409,342,10910,9024570.37,22064.964229,27720.116,122,NULL,NULL
+High-cost claims at P90 threshold,200,196,8550,10836801.51,54184.007550,27720.116,200,NULL,NULL

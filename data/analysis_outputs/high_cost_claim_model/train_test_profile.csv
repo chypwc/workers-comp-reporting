@@ -1,0 +1,3 @@
+split_name,row_count,high_cost_target_count,high_cost_target_rate,model_record_review_required_count
+train,1600,160,0.1,144
+test,400,40,0.1,50

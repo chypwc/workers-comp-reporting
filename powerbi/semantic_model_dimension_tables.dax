@@ -1,0 +1,250 @@
+/*
+Power BI semantic model dimension tables
+
+Use:
+1. Power BI Desktop > Modeling > New table.
+2. Paste one table expression at a time.
+3. Create the relationships listed in docs/powerbi_semantic_model_design.md.
+
+These dimensions are intentionally lightweight because the source entities are
+curated aggregate views, not transaction-level fact tables.
+*/
+
+Dim Reporting Period =
+VAR Periods =
+    DISTINCT (
+        UNION (
+            SELECTCOLUMNS ( 'Claims Operational Summary', "Reporting Period", 'Claims Operational Summary'[reporting_period] ),
+            SELECTCOLUMNS ( 'Return To Work Summary', "Reporting Period", 'Return To Work Summary'[reporting_period] ),
+            SELECTCOLUMNS ( 'Claims Financial Summary', "Reporting Period", 'Claims Financial Summary'[reporting_period] ),
+            SELECTCOLUMNS ( 'Claims Expense Note', "Reporting Period", 'Claims Expense Note'[reporting_period] ),
+            SELECTCOLUMNS ( 'Claims Trend Liability Insight', "Reporting Period", 'Claims Trend Liability Insight'[reporting_period] ),
+            SELECTCOLUMNS ( 'Financial Income Expenses', "Reporting Period", 'Financial Income Expenses'[reporting_period] ),
+            SELECTCOLUMNS ( 'Financial Assets Liabilities', "Reporting Period", 'Financial Assets Liabilities'[reporting_period] ),
+            SELECTCOLUMNS ( 'Financial Cash Flows', "Reporting Period", 'Financial Cash Flows'[reporting_period] ),
+            SELECTCOLUMNS ( 'Financial Budget Variance', "Reporting Period", 'Financial Budget Variance'[reporting_period] ),
+            SELECTCOLUMNS ( 'Outstanding Claims Liability Note', "Reporting Period", 'Outstanding Claims Liability Note'[reporting_period] ),
+            SELECTCOLUMNS ( 'Actuarial Valuation Reconciliation', "Reporting Period", 'Actuarial Valuation Reconciliation'[reporting_period] ),
+            SELECTCOLUMNS ( 'Statement Of Performance', "Reporting Period", 'Statement Of Performance'[reporting_period] ),
+            SELECTCOLUMNS ( 'Source Reconciliation Summary', "Reporting Period", 'Source Reconciliation Summary'[reporting_period] ),
+            SELECTCOLUMNS ( 'Reporting Obligation Status', "Reporting Period", 'Reporting Obligation Status'[reporting_period] )
+        )
+    )
+RETURN
+    ADDCOLUMNS (
+        Periods,
+        "Period Start Date", DATE ( VALUE ( LEFT ( [Reporting Period], 4 ) ), VALUE ( RIGHT ( [Reporting Period], 2 ) ), 1 ),
+        "Financial Year",
+            VAR PeriodMonth = VALUE ( RIGHT ( [Reporting Period], 2 ) )
+            VAR PeriodYear = VALUE ( LEFT ( [Reporting Period], 4 ) )
+            RETURN
+                IF (
+                    PeriodMonth >= 7,
+                    FORMAT ( PeriodYear, "0000" ) & "-" & RIGHT ( FORMAT ( PeriodYear + 1, "0000" ), 2 ),
+                    FORMAT ( PeriodYear - 1, "0000" ) & "-" & RIGHT ( FORMAT ( PeriodYear, "0000" ), 2 )
+                ),
+        "Month Number", VALUE ( RIGHT ( [Reporting Period], 2 ) ),
+        "Month Name", FORMAT ( DATE ( VALUE ( LEFT ( [Reporting Period], 4 ) ), VALUE ( RIGHT ( [Reporting Period], 2 ) ), 1 ), "MMM" )
+    )
+
+
+Dim Agency =
+DISTINCT (
+    UNION (
+        SELECTCOLUMNS ( 'Claims Operational Summary', "Agency", 'Claims Operational Summary'[agency_reporting_name] ),
+        SELECTCOLUMNS ( 'Return To Work Summary', "Agency", 'Return To Work Summary'[agency_reporting_name] ),
+        SELECTCOLUMNS ( 'Claims Financial Summary', "Agency", 'Claims Financial Summary'[agency_reporting_name] )
+    )
+)
+
+
+Dim Business Unit =
+DISTINCT (
+    SELECTCOLUMNS (
+        'Claims Financial Summary',
+        "Agency", 'Claims Financial Summary'[agency_reporting_name],
+        "Business Unit", 'Claims Financial Summary'[business_unit_reporting_name]
+    )
+)
+
+
+Dim Workplace Region =
+DISTINCT (
+    SELECTCOLUMNS (
+        'Claims Financial Summary',
+        "Workplace Region", 'Claims Financial Summary'[workplace_region]
+    )
+)
+
+
+Dim Claim Type =
+VAR ClaimTypes =
+    DISTINCT (
+        UNION (
+            SELECTCOLUMNS ( 'Claims Operational Summary', "Claim Type", 'Claims Operational Summary'[claim_type_reporting] ),
+            SELECTCOLUMNS ( 'Return To Work Summary', "Claim Type", 'Return To Work Summary'[claim_type_reporting] ),
+            SELECTCOLUMNS ( 'Claims Financial Summary', "Claim Type", 'Claims Financial Summary'[claim_type_reporting] )
+        )
+    )
+RETURN
+    ADDCOLUMNS (
+        ClaimTypes,
+        "Claim Type Group",
+            SWITCH (
+                TRUE (),
+                [Claim Type] = "Lost Time", "Lost Time",
+                [Claim Type] = "Medical Only", "Medical Only",
+                [Claim Type] = "Common Law", "Common Law",
+                "Other Claim Type"
+            )
+    )
+
+
+Dim Claim Status =
+VAR ClaimStatuses =
+    DISTINCT (
+        UNION (
+            SELECTCOLUMNS ( 'Claims Operational Summary', "Claim Status", 'Claims Operational Summary'[claim_status_reporting] ),
+            SELECTCOLUMNS ( 'Claims Financial Summary', "Claim Status", 'Claims Financial Summary'[claim_status_reporting] )
+        )
+    )
+RETURN
+    ADDCOLUMNS (
+        ClaimStatuses,
+        "Claim Status Group",
+            SWITCH (
+                TRUE (),
+                [Claim Status] IN { "Active", "Closed" }, [Claim Status],
+                [Claim Status] IN { "Rejected" }, "Rejected",
+                "Open or Pending"
+            )
+    )
+
+
+Dim Liability Status =
+DISTINCT (
+    SELECTCOLUMNS (
+        'Claims Operational Summary',
+        "Liability Status", 'Claims Operational Summary'[liability_status_reporting]
+    )
+)
+
+
+Dim Injury Type =
+DISTINCT (
+    UNION (
+        SELECTCOLUMNS (
+            'Claims Operational Summary',
+            "Injury Type", 'Claims Operational Summary'[injury_type_reporting],
+            "Injury Type Group", 'Claims Operational Summary'[injury_type_group],
+            "Psychological / Physical Group", 'Claims Operational Summary'[injury_type_group]
+        ),
+        SELECTCOLUMNS (
+            'Return To Work Summary',
+            "Injury Type", 'Return To Work Summary'[injury_type_reporting],
+            "Injury Type Group", 'Return To Work Summary'[injury_type_group],
+            "Psychological / Physical Group", 'Return To Work Summary'[injury_type_group]
+        ),
+        SELECTCOLUMNS (
+            'Claims Financial Summary',
+            "Injury Type", 'Claims Financial Summary'[injury_type_reporting],
+            "Injury Type Group", 'Claims Financial Summary'[injury_type_group],
+            "Psychological / Physical Group", 'Claims Financial Summary'[psychological_physical_group]
+        )
+    )
+)
+
+
+Dim Financial Statement Line =
+DISTINCT (
+    UNION (
+        SELECTCOLUMNS (
+            'Financial Income Expenses',
+            "Statement Name", 'Financial Income Expenses'[statement_name],
+            "Statement Section", 'Financial Income Expenses'[statement_section],
+            "Statement Line", 'Financial Income Expenses'[statement_line],
+            "Display Order", 'Financial Income Expenses'[statement_display_order]
+        ),
+        SELECTCOLUMNS (
+            'Financial Assets Liabilities',
+            "Statement Name", 'Financial Assets Liabilities'[statement_name],
+            "Statement Section", 'Financial Assets Liabilities'[statement_section],
+            "Statement Line", 'Financial Assets Liabilities'[statement_line],
+            "Display Order", 'Financial Assets Liabilities'[statement_display_order]
+        ),
+        SELECTCOLUMNS (
+            'Financial Budget Variance',
+            "Statement Name", 'Financial Budget Variance'[statement_name],
+            "Statement Section", 'Financial Budget Variance'[statement_section],
+            "Statement Line", 'Financial Budget Variance'[statement_line],
+            "Display Order", 'Financial Budget Variance'[statement_display_order]
+        )
+    )
+)
+
+
+Dim Cash Flow Line =
+DISTINCT (
+    SELECTCOLUMNS (
+        'Financial Cash Flows',
+        "Cash Flow Section", 'Financial Cash Flows'[cash_flow_section],
+        "Cash Flow Line", 'Financial Cash Flows'[cash_flow_line],
+        "Display Order", 'Financial Cash Flows'[cash_flow_display_order]
+    )
+)
+
+
+Dim Liability Component =
+DISTINCT (
+    SELECTCOLUMNS (
+        'Outstanding Claims Liability Note',
+        "Liability Component", 'Outstanding Claims Liability Note'[liability_component_reporting]
+    )
+)
+
+
+Dim Performance Indicator =
+DISTINCT (
+    SELECTCOLUMNS (
+        'Statement Of Performance',
+        "Indicator Code", 'Statement Of Performance'[indicator_code],
+        "Indicator Name", 'Statement Of Performance'[indicator_name],
+        "Indicator Group", 'Statement Of Performance'[indicator_group],
+        "Reporting Unit", 'Statement Of Performance'[reporting_unit],
+        "Target Direction", 'Statement Of Performance'[target_direction]
+    )
+)
+
+
+Dim Reconciliation Category =
+DISTINCT (
+    SELECTCOLUMNS (
+        'Source Reconciliation Summary',
+        "Reconciliation Category", 'Source Reconciliation Summary'[reconciliation_category],
+        "Run Status", 'Source Reconciliation Summary'[run_status]
+    )
+)
+
+
+Dim Data Quality Check =
+DISTINCT (
+    SELECTCOLUMNS (
+        'Data Quality Summary',
+        "Check Category", 'Data Quality Summary'[check_category],
+        "Check Status", 'Data Quality Summary'[check_status],
+        "Expected Result", 'Data Quality Summary'[expected_result]
+    )
+)
+
+
+Dim Reporting Obligation =
+DISTINCT (
+    SELECTCOLUMNS (
+        'Reporting Obligation Status',
+        "Obligation Group", 'Reporting Obligation Status'[obligation_group],
+        "Obligation Type", 'Reporting Obligation Status'[obligation_type_reporting],
+        "Submission Status", 'Reporting Obligation Status'[submission_status_reporting],
+        "Approval Required Flag", 'Reporting Obligation Status'[approval_required_flag],
+        "Approval Status", 'Reporting Obligation Status'[approval_status_raw]
+    )
+)

@@ -1,0 +1,5 @@
+﻿reporting_period,reconciliation_category,statement_section,reconciliation_line_count,budget_amount_total,actual_amount_total,actual_minus_budget_variance_total,review_line_count
+2025-06,Budget to actual,Current Receivables,1,1069172.60,1079792.91,10620.31,0
+2025-06,Budget to actual,Expenses,4,10180263.40,32113154.95,21932891.55,1
+2025-06,Budget to actual,Income,1,246017.16,238447.21,-7569.95,0
+2025-06,Budget to actual,Unmapped or Review,1,0.00,1507.90,1507.90,1
